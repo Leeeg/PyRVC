@@ -1,0 +1,5 @@
+gradio-client[all]
+websocket-client
+websockets
+requests
+python-dotenv
